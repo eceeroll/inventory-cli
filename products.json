@@ -1,0 +1,52 @@
+[
+    {
+        "name": "Apple",
+        "category": "fruit",
+        "price": 3
+    },
+    {
+        "name": "Banana",
+        "category": "fruit",
+        "price": 2
+    },
+    {
+        "name": "Cherry",
+        "category": "fruit",
+        "price": 9
+    },
+    {
+        "name": "Milk",
+        "category": "dairy",
+        "price": 5
+    },
+    {
+        "name": "Cheese",
+        "category": "dairy",
+        "price": 12
+    },
+    {
+        "name": "Yogurt",
+        "category": "dairy",
+        "price": 4
+    },
+    {
+        "name": "Bread",
+        "category": "bakery",
+        "price": 4
+    },
+    {
+        "name": "Bagel",
+        "category": "bakery",
+        "price": 3
+    },
+    {
+        "name": "Soap",
+        "category": "household",
+        "price": 6
+    },
+    {
+        "name": "Sponge",
+        "category": "household",
+        "price": 2
+    }
+]
